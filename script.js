@@ -278,16 +278,6 @@ createApp({
                 due: '2026/-/-',
                 avatar: '/api/avatar/shenryo.jpg'
             },
-
-            {
-                client: 'kirin_white 麒麟白牙',
-                type: 'Flat Color 2-View Reference (With Outfit)',
-                payment: 'Prepay ¥350',
-                progress: 0,
-                due: '2026/-/-',
-                avatar: '/api/avatar/kirin_white.jpg'
-
-            },
             {
                 client: 'Sola空',
                 type: 'Painterly Style Half Body',
