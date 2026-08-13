@@ -310,7 +310,7 @@ createApp({
                 client: 'AzoRyan',
                 type: 'Painterly Style Half Body (2 Characters)',
                 payment: '--',
-                progress: 30,
+                progress: 200,
                 due: '2026/-/-',
                 avatar: '/api/avatar/AzoRyan.jpg'
 
